@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Salesforce+Sans:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Salesforce Lightning Design System inspired styles */
+:root {
+    --slds-brand: #0176d3;
+    --slds-brand-dark: #014486;
+    --slds-text-default: #080707;
+    --slds-text-weak: #706e6b;
+    --slds-border: #c9c7c5;
+    --slds-background: #f3f2f2;
+}
+
+body {
+    font-family: 'Salesforce Sans', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* SLDS Button Styles */
+.slds-button {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--slds-border);
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.slds-button-brand {
+    background: var(--slds-brand);
+    color: white;
+    border-color: var(--slds-brand);
+}
+
+.slds-button-brand:hover {
+    background: var(--slds-brand-dark);
+    border-color: var(--slds-brand-dark);
+}
+
+.slds-button-neutral {
+    background: white;
+    color: var(--slds-text-default);
+}
+
+.slds-button-neutral:hover {
+    background: var(--slds-background);
+}
+
+/* SLDS Input Styles */
+.slds-input {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--slds-border);
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    transition: border-color 0.2s;
+}
+
+.slds-input:focus {
+    outline: none;
+    border-color: var(--slds-brand);
+    box-shadow: 0 0 3px var(--slds-brand);
+}
+
+/* SLDS Card */
+.slds-card {
+    background: white;
+    border: 1px solid var(--slds-border);
+    border-radius: 0.25rem;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+.slds-card__header {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--slds-border);
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.slds-card__body {
+    padding: 1rem;
+}
